@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#21191a">
+<meta name="description" content="The AMORE New Year Collection: twenty handcrafted bouquets, baskets, wreaths and planters for 2027.">
+<title>AMORE New Year Collection 2027</title>
+<link rel="preload" as="image" href="assets/cover-new-year.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bellefair&family=Marcellus&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="reader">
+  <header class="brandline"><span>AMORE · Handcrafted for you</span><span>The New Year · 2027</span></header>
+
+  <section class="book" id="book" aria-label="AMORE New Year catalogue"></section>
+
+  <nav class="controls" aria-label="Turn pages">
+    <button class="turn" id="prev" type="button">← Back</button>
+    <span id="counter" aria-live="polite">Cover</span>
+    <button class="turn" id="next" type="button">Turn page →</button>
+  </nav>
+  <p class="hint" id="hint">Drag or swipe a page to turn it. Tap a photo to see it larger.</p>
+</main>
+
+<dialog class="viewer" id="viewer" aria-label="Product photo">
+  <figure>
+    <img id="viewerImg" alt="">
+    <figcaption>
+      <span class="viewer-text"><span class="viewer-name" id="viewerName"></span><span class="viewer-no" id="viewerNo"></span></span>
+      <button class="heart" id="viewerHeart" type="button"></button>
+    </figcaption>
+    <a class="act" id="viewerAsk" target="_blank" rel="noopener">Ask about this on WhatsApp</a>
+  </figure>
+  <button class="viewer-nav viewer-prev" id="viewerPrev" type="button" aria-label="Previous piece">‹</button>
+  <button class="viewer-nav viewer-next" id="viewerNext" type="button" aria-label="Next piece">›</button>
+  <button class="viewer-close" id="viewerClose" type="button" aria-label="Close">×</button>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/fireworks.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>
